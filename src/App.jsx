@@ -6,7 +6,7 @@ import Dashboard from './components/Dashboard/Dashboard'
 function App() {
   const [mode, setMode] = useState(true);
   return (
-    <div className='container'>
+    <div>
       <Header mode={mode} setMode={setMode} />
       <Dashboard mode={mode} setMode={setMode}/>
     </div>
