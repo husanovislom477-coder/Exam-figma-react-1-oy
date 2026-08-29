@@ -7,7 +7,7 @@ import "./App.css"
 function App() {
   const [mode, setMode] = useState(true);
   return (
-    <div className='w-[100%] salom'>
+    <div className='salom'>
       <Header mode={mode} setMode={setMode} />
       <Dashboard mode={mode} setMode={setMode}/>
     </div>
